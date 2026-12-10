@@ -286,7 +286,7 @@ export default function Research() {
             <span className="paper-number">7. </span>
             Atsusaka, Yuki, and Theodore Landsman. 2027. {" "}
             <a
-              href="https://osf.io/preprints/socarxiv/r3nsm_v1"
+              href="https://osf.io/preprints/socarxiv/r3nsm_v2"
               target="_blank"
               rel="noreferrer"
             >
@@ -304,7 +304,7 @@ export default function Research() {
             >
               [Project website]
             </a>
-            <Abstract paperId="r3nsm_v1">
+            <Abstract paperId="r3nsm_v2">
               The concept of rankings has long been central to politics and
               political institutions. Despite a long history and resurgent
               interest in political science, statistical methods for analyzing
