@@ -88,7 +88,7 @@ export default function Rankings() {
           <li>
             Atsusaka, Yuki, and Theodore Landsman. 2027.{" "}
             <a
-              href="https://osf.io/preprints/socarxiv/r3nsm_v1"
+              href="https://osf.io/preprints/socarxiv/r3nsm_v2"
               target="_blank"
               rel="noreferrer"
             >
