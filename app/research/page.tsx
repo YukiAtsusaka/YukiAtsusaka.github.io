@@ -106,7 +106,7 @@ export default function Research() {
               “Addressing Measurement Errors in Ranking Questions for the Social
               Sciences.”
             </a>{" "}
-            <em>Political Analysis</em>.<br />
+            <em>Political Analysis</em> 33(4): 339–360.<br />
             <a
               href="https://sysilviakim.com/rankingQ/"
               target="_blank"
