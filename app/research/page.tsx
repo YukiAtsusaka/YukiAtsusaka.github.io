@@ -1,6 +1,22 @@
 import PageIntro from "../../components/PageIntro";
 import publicationMetrics from "../../data/publication-metrics.json";
 
+const topics = {
+  electoral: "Electoral systems",
+  representation: "Race and representation",
+  methodology: "Political methodology",
+};
+
+function PaperTags({ tags }: { tags: (keyof typeof topics)[] }) {
+  return (
+    <span className="paper-tags">
+      {tags.map((tag) => (
+        <span key={tag} className={`paper-tag topic-${tag}`}>{topics[tag]}</span>
+      ))}
+    </span>
+  );
+}
+
 type AccessMetric = { views: number; downloads: number; updated: string; source: string; publisherAccesses?: number; publisherSource?: string; publisherUpdated?: string; publisherVerification?: string };
 const accessMetrics: Record<string, AccessMetric> = publicationMetrics;
 
@@ -41,7 +57,7 @@ export default function Research() {
       <section className="research-page">
         <h2>Publications</h2>
         <div className="paper-list" style={{ display: "flex", flexDirection: "column" }}>
-          <p>
+          <article>
             <span className="paper-number">5. </span>Atsusaka, Yuki, and Jordan
             Holbrook. 2026.{" "}
             <a
@@ -94,8 +110,9 @@ export default function Research() {
               questions in electoral competition under RCV. Our project and user
               interface are also available on our corresponding website.
             </Abstract>
-          </p>
-          <p>
+            <PaperTags tags={["electoral"]} />
+          </article>
+          <article>
             <span className="paper-number">4. </span>Atsusaka, Yuki, and
             Seo-young Silvia Kim. 2025.{" "}
             <a
@@ -148,8 +165,9 @@ export default function Research() {
               respondents offered random responses and that these responses may
               affect our substantive conclusions.
             </Abstract>
-          </p>
-          <p>
+            <PaperTags tags={["representation", "methodology"]} />
+          </article>
+          <article>
             <span className="paper-number">3. </span>Atsusaka, Yuki. 2025.{" "}
             <a
               href="https://doi.org/10.1017/pan.2024.9"
@@ -192,8 +210,9 @@ export default function Research() {
               ranking. This work has implications for ballot design, survey
               research, and ranking data analysis.
             </Abstract>
-          </p>
-          <p>
+            <PaperTags tags={["electoral", "methodology"]} />
+          </article>
+          <article>
             <span className="paper-number">2. </span>Atsusaka, Yuki, and
             Randolph T. Stevenson. 2023.{" "}
             <a
@@ -242,8 +261,9 @@ export default function Research() {
               analysis and parameter selection. Our method can be implemented
               through the open-source software cWise.
             </Abstract>
-          </p>
-          <p>
+            <PaperTags tags={["methodology"]} />
+          </article>
+          <article>
             <span className="paper-number">1. </span>Atsusaka, Yuki. 2021.{" "}
             <a
               href="https://doi.org/10.1017/S000305542100054X"
@@ -281,8 +301,9 @@ export default function Research() {
               representation in redistricting and voting rights cases and can be
               implemented through the open-source software logical.
             </Abstract>
-          </p>
-          <p style={{ order: -2 }}>
+            <PaperTags tags={["electoral", "representation"]} />
+          </article>
+          <article style={{ order: -2 }}>
             <span className="paper-number">7. </span>
             Atsusaka, Yuki, and Theodore Landsman. 2027. {" "}
             <a
@@ -293,6 +314,9 @@ export default function Research() {
               “Practical Framework for Ranking Data Analysis in Political
               Science.”
             </a>{" "}
+            In <em>Ranked-Choice Voting and Democracy</em>, edited by Jay
+            Wendland, Erin Carman, and David Schultz. University of Michigan
+            Press (Advanced Contract).{" "}
             <strong>
               <em>Forthcoming.</em>
             </strong>
@@ -321,8 +345,9 @@ export default function Research() {
               structure electoral competition in RCV, demonstrating how ordinal
               ballots offer insights that categorical ballots cannot provide.
             </Abstract>
-          </p>
-          <p style={{ order: -1 }}>
+            <PaperTags tags={["electoral", "methodology"]} />
+          </article>
+          <article style={{ order: -1 }}>
             <span className="paper-number">6. </span>
             Atsusaka, Yuki, and Shubhangi Singh. 2026. {" "}
             <a
@@ -368,82 +393,70 @@ export default function Research() {
               leaning in the Syrian civil war, and legislative accountability
               for affordable health care.
             </Abstract>
-          </p>
+            <PaperTags tags={["methodology"]} />
+          </article>
         </div>
         <h2>Selected Working Papers</h2>
         <div className="working-papers">
-          <p>
-            <a
-              href="https://osf.io/preprints/socarxiv/ctgkn_v1"
-              target="_blank"
-              rel="noreferrer"
-            >
-              “Who Do People Blame for Affective Polarization?”
-            </a>{" "}
-            With Seo-young Silvia Kim.{" "}
-            <strong>
-              <em>Under review.</em>
-            </strong>
-            <Abstract>
-              Who do Americans blame for the rise of affective polarization?
-              Using an original nationally representative survey with ranking
-              questions, we show how Americans account for five actors’
-              responsibility for partisan animosity: politicians, traditional
-              media, social media, interest groups, and citizens. Politicians
-              receive the most blame, followed by traditional media, social
-              media, and interest groups; citizens receive the least. The
-              sharpest partisan division concerns traditional media, with
-              Republicans assigning it substantially more blame than Democrats.
-              These findings suggest that citizen-targeted depolarization
-              interventions may face legitimacy challenges and that anti-press
-              blame is more nuanced than a simple extension of partisanship.
-            </Abstract>
-          </p>
-        </div>
-        <h2>Pre-Analysis Plan</h2>
-        <div className="working-papers">
-          <p>
-            <a
-              href="https://osf.io/zuhac/overview"
-              target="_blank"
-              rel="noreferrer"
-            >
-              “Pre-Analysis Plan: Predicting Racial Descriptive Representation
-              in the U.S. Congress: The Case of the 2026 Midterm Elections.”
-            </a>
-            <br />
-            <a
-              href="https://logical-model.github.io/predictions-2026/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              [Project website]
-            </a>{" "}
-            <a href="/papers/atsusaka-kolbe-2026-v2.pdf" download>
-              [Download PDF]
-            </a>
-            <Abstract>
-              Racial descriptive representation in the U.S. Congress has shaped
-              debates over redistricting, voting rights, and partisan politics.
-              We develop theory-based predictions of racial descriptive
-              representation in the 2026 congressional elections. Drawing on a
-              recent theoretical model with two inputs—district racial
-              composition and the prior electoral performance of co-ethnic
-              candidates—we generate district-level probabilistic predictions of
-              winners’ racial group before Election Day. We predict that, in
-              some districts, a focal racial group has a high probability of
-              electoral victory even when it does not constitute a numerical
-              majority. Nationally, we predict that the U.S. House will elect 7
-              Asian, 40 Black, 39 Latino, and 349 White legislators. These
-              predictions imply White overrepresentation in the House in the
-              120th Congress by 14 percentage points, alongside Asian, Black,
-              and Latino underrepresentation by 5, 3, and 3 percentage points,
-              respectively, relative to each group’s share of the citizen
-              voting-age population. If accurate, the forecasts will demonstrate
-              the predictive value of local electoral context beyond district
-              racial composition alone.
-            </Abstract>
-          </p>
+          <h3 className="topic-electoral">{topics.electoral}</h3>
+          <ul>
+            <li>
+              “Evaluating Assumptions in Electoral Systems Theories: The Case of
+              Preferential Electoral Systems” (w/ Jordan Holbrook)
+            </li>
+            <li>
+              “Expressive Capacity and Duverger’s Theory: Evidence from
+              Preferential Electoral Systems” (w/ Jordan Holbrook)
+            </li>
+            <li>
+              “Candidate Rankings and the Incumbency Advantage under Preferential
+              Electoral Systems” (w/ Silviya Valeva &amp; Agustin Vallejo)
+            </li>
+            <li>
+              “Donkey Voting in Preferential Electoral Systems: Natural Experiments
+              in Alaska’s Statewide Races” (w/ Duc G. Nguyen)
+            </li>
+            <li>
+              “Centripetal and Centrifugal Incentives in Preferential Electoral
+              Systems” (w/ Theodore Landsman)
+            </li>
+          </ul>
+          <h3 className="topic-representation">{topics.representation}</h3>
+          <ul>
+            <li>
+              “Predicting Racial Descriptive Representation in the U.S. Congress:
+              The Case of the 2026 Midterm Elections.” (w/ Kolbe A. Dumas)
+              <br />
+              <a
+                href="https://osf.io/zuhac/overview"
+                target="_blank"
+                rel="noreferrer"
+              >
+                [Pre-Analysis Plan]
+              </a>{" "}
+              <a
+                href="https://logical-model.github.io/predictions-2026/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                [Project website]
+              </a>{" "}
+              <a href="/papers/atsusaka-kolbe-2026-v2.pdf" download>
+                [Download PDF]
+              </a>
+            </li>
+            <li>
+              “Quantifying Group-Based Electoral Competitiveness” (w/ Diana Da In
+              Lee &amp; Hane Lee)
+            </li>
+          </ul>
+          <h3 className="topic-methodology">{topics.methodology}</h3>
+          <ul>
+            <li>
+              “Missing Data Approach to Partially Ranked Data: Application to
+              Electoral Systems” (w/ Naijia Liu)
+            </li>
+          </ul>
         </div>
         <p className="working-papers-note">
           For other working papers, see <a href="/cv/">CV</a>.
