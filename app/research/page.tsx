@@ -402,30 +402,30 @@ export default function Research() {
           <ul>
             <li>
               “Evaluating Assumptions in Electoral Systems Theories: The Case of
-              Preferential Electoral Systems” (w/ Jordan Holbrook)
+              Preferential Electoral Systems” (w/&nbsp;Jordan&nbsp;Holbrook)
             </li>
             <li>
               “Expressive Capacity and Duverger’s Theory: Evidence from
-              Preferential Electoral Systems” (w/ Jordan Holbrook)
+              Preferential Electoral Systems” (w/&nbsp;Jordan&nbsp;Holbrook)
             </li>
             <li>
               “Candidate Rankings and the Incumbency Advantage under Preferential
-              Electoral Systems” (w/ Silviya Valeva &amp; Agustin Vallejo)
+              Electoral Systems” (w/&nbsp;Silviya&nbsp;Valeva &amp; Agustin&nbsp;Vallejo)
             </li>
             <li>
               “Donkey Voting in Preferential Electoral Systems: Natural Experiments
-              in Alaska’s Statewide Races” (w/ Duc G. Nguyen)
+              in Alaska’s Statewide Races” (w/&nbsp;Duc&nbsp;G.&nbsp;Nguyen)
             </li>
             <li>
               “Centripetal and Centrifugal Incentives in Preferential Electoral
-              Systems” (w/ Theodore Landsman)
+              Systems” (w/&nbsp;Theodore&nbsp;Landsman)
             </li>
           </ul>
           <h3 className="topic-representation">{topics.representation}</h3>
           <ul>
             <li>
               “Predicting Racial Descriptive Representation in the U.S. Congress:
-              The Case of the 2026 Midterm Elections.” (w/ Kolbe A. Dumas)
+              The Case of the 2026 Midterm Elections.” (w/&nbsp;Kolbe&nbsp;A.&nbsp;Dumas)
               <br />
               <a
                 href="https://osf.io/zuhac/overview"
@@ -446,15 +446,14 @@ export default function Research() {
               </a>
             </li>
             <li>
-              “Quantifying Group-Based Electoral Competitiveness” (w/ Diana Da In
-              Lee &amp; Hane Lee)
+              “Quantifying Group-Based Electoral Competitiveness” (w/&nbsp;Diana&nbsp;Da&nbsp;In&nbsp;Lee &amp; Hane&nbsp;Lee)
             </li>
           </ul>
           <h3 className="topic-methodology">{topics.methodology}</h3>
           <ul>
             <li>
               “Missing Data Approach to Partially Ranked Data: Application to
-              Electoral Systems” (w/ Naijia Liu)
+              Electoral Systems” (w/&nbsp;Naijia&nbsp;Liu)
             </li>
           </ul>
         </div>
