@@ -4,23 +4,23 @@
     "downloads": 281,
     "updated": "2026-11-26",
     "source": "https://osf.io/preprints/socarxiv/27hgx_v3",
-    "publisherAccesses": 2413,
+    "publisherAccesses": 2427,
     "publisherSource": "https://www.nature.com/articles/s41597-026-07623-3",
-    "publisherUpdated": "2026-12-17",
-    "publisherVerification": "Nature article page: 2413 Accesses, verified public publisher page"
+    "publisherUpdated": "2026-12-18",
+    "publisherVerification": "Nature article page: 2427 Accesses, verified public publisher page"
   },
   "3ys8x_v1": {
     "views": 1818,
     "downloads": 2901,
     "updated": "2026-11-26",
     "source": "https://osf.io/3ys8x_v1",
-    "publisherAccesses": 3738,
+    "publisherAccesses": 3752,
     "publisherSource": "https://www.cambridge.org/core/journals/political-analysis/article/addressing-measurement-errors-in-ranking-questions-for-the-social-sciences/6960C9B762A182E2C5C064E4F32D26AD",
-    "publisherUpdated": "2026-12-16",
-    "publisherVerification": "Cambridge Core Metrics tab: 2268 HTML views + 1470 PDF views; abstract views excluded",
-    "publisherHtmlViews": 2268,
-    "publisherPdfViews": 1470,
-    "publisherAbstractViews": 2251
+    "publisherUpdated": "2026-12-18",
+    "publisherVerification": "Cambridge Core Metrics tab: 2272 HTML views + 1480 PDF views; abstract views excluded",
+    "publisherHtmlViews": 2272,
+    "publisherPdfViews": 1480,
+    "publisherAbstractViews": 2254
   },
   "r3nsm_v1": {
     "views": 96,
@@ -45,38 +45,38 @@
     "downloads": 1764,
     "updated": "2026-12-13",
     "source": "https://www.cambridge.org/core/journals/political-analysis/article/analyzing-ballot-order-effects-when-voters-rank-candidates/875780C729250C5D5464A57F8B243377",
-    "publisherAccesses": 4346,
+    "publisherAccesses": 4368,
     "publisherSource": "https://www.cambridge.org/core/journals/political-analysis/article/analyzing-ballot-order-effects-when-voters-rank-candidates/875780C729250C5D5464A57F8B243377",
-    "publisherUpdated": "2026-12-16",
-    "publisherVerification": "Cambridge Core Metrics tab: 2574 HTML views + 1772 PDF views; abstract views excluded",
-    "publisherHtmlViews": 2574,
-    "publisherPdfViews": 1772,
-    "publisherAbstractViews": 2560
+    "publisherUpdated": "2026-12-18",
+    "publisherVerification": "Cambridge Core Metrics tab: 2580 HTML views + 1788 PDF views; abstract views excluded",
+    "publisherHtmlViews": 2580,
+    "publisherPdfViews": 1788,
+    "publisherAbstractViews": 2566
   },
   "cambridge-crosswise": {
     "views": 1758,
     "downloads": 1196,
     "updated": "2026-12-13",
     "source": "https://www.cambridge.org/core/journals/political-analysis/article/biascorrected-estimator-for-the-crosswise-model-with-inattentive-respondents/A3A92B0C95713711980C9296DEAF7A1E",
-    "publisherAccesses": 2965,
+    "publisherAccesses": 2968,
     "publisherSource": "https://www.cambridge.org/core/journals/political-analysis/article/biascorrected-estimator-for-the-crosswise-model-with-inattentive-respondents/A3A92B0C95713711980C9296DEAF7A1E",
-    "publisherUpdated": "2026-12-16",
-    "publisherVerification": "Cambridge Core Metrics tab: 1765 HTML views + 1200 PDF views; abstract views excluded",
-    "publisherHtmlViews": 1765,
-    "publisherPdfViews": 1200,
-    "publisherAbstractViews": 2751
+    "publisherUpdated": "2026-12-18",
+    "publisherVerification": "Cambridge Core Metrics tab: 1767 HTML views + 1201 PDF views; abstract views excluded",
+    "publisherHtmlViews": 1767,
+    "publisherPdfViews": 1201,
+    "publisherAbstractViews": 2753
   },
   "cambridge-logical": {
     "views": 2910,
     "downloads": 1944,
     "updated": "2026-12-13",
     "source": "https://www.cambridge.org/core/journals/american-political-science-review/article/logical-model-for-predicting-minority-representation-application-to-redistricting-and-voting-rights-cases/86C3B6E592B2B9111F58634AE656CD60",
-    "publisherAccesses": 4861,
+    "publisherAccesses": 4870,
     "publisherSource": "https://www.cambridge.org/core/journals/american-political-science-review/article/logical-model-for-predicting-minority-representation-application-to-redistricting-and-voting-rights-cases/86C3B6E592B2B9111F58634AE656CD60",
-    "publisherUpdated": "2026-12-16",
-    "publisherVerification": "Cambridge Core Metrics tab: 2915 HTML views + 1946 PDF views; abstract views excluded",
-    "publisherHtmlViews": 2915,
-    "publisherPdfViews": 1946,
-    "publisherAbstractViews": 5431
+    "publisherUpdated": "2026-12-18",
+    "publisherVerification": "Cambridge Core Metrics tab: 2919 HTML views + 1951 PDF views; abstract views excluded",
+    "publisherHtmlViews": 2919,
+    "publisherPdfViews": 1951,
+    "publisherAbstractViews": 5434
   }
 }
