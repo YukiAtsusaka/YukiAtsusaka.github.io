@@ -7,11 +7,21 @@ const topics = {
   methodology: "Political methodology",
 };
 
+const tagLabels = { electoral: "E", representation: "R", methodology: "M" };
+
 function PaperTags({ tags }: { tags: (keyof typeof topics)[] }) {
   return (
     <span className="paper-tags">
       {tags.map((tag) => (
-        <span key={tag} className={`paper-tag topic-${tag}`}>{topics[tag]}</span>
+        <span
+          key={tag}
+          className={`paper-tag topic-${tag}`}
+          role="img"
+          aria-label={topics[tag]}
+          title={topics[tag]}
+        >
+          {tagLabels[tag]}
+        </span>
       ))}
     </span>
   );
