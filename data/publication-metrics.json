@@ -14,13 +14,13 @@
     "downloads": 2901,
     "updated": "2026-11-26",
     "source": "https://osf.io/3ys8x_v1",
-    "publisherAccesses": 3761,
+    "publisherAccesses": 3775,
     "publisherSource": "https://www.cambridge.org/core/journals/political-analysis/article/addressing-measurement-errors-in-ranking-questions-for-the-social-sciences/6960C9B762A182E2C5C064E4F32D26AD",
-    "publisherUpdated": "2026-12-19",
-    "publisherVerification": "Cambridge Core Metrics tab: 2274 HTML views + 1487 PDF views; abstract views excluded",
-    "publisherHtmlViews": 2274,
-    "publisherPdfViews": 1487,
-    "publisherAbstractViews": 2256
+    "publisherUpdated": "2026-12-21",
+    "publisherVerification": "Cambridge Core Metrics tab: 2279 HTML views + 1496 PDF views; abstract views excluded",
+    "publisherHtmlViews": 2279,
+    "publisherPdfViews": 1496,
+    "publisherAbstractViews": 2261
   },
   "r3nsm_v1": {
     "views": 96,
@@ -45,38 +45,38 @@
     "downloads": 1764,
     "updated": "2026-12-13",
     "source": "https://www.cambridge.org/core/journals/political-analysis/article/analyzing-ballot-order-effects-when-voters-rank-candidates/875780C729250C5D5464A57F8B243377",
-    "publisherAccesses": 4377,
+    "publisherAccesses": 4390,
     "publisherSource": "https://www.cambridge.org/core/journals/political-analysis/article/analyzing-ballot-order-effects-when-voters-rank-candidates/875780C729250C5D5464A57F8B243377",
-    "publisherUpdated": "2026-12-19",
-    "publisherVerification": "Cambridge Core Metrics tab: 2583 HTML views + 1794 PDF views; abstract views excluded",
-    "publisherHtmlViews": 2583,
-    "publisherPdfViews": 1794,
-    "publisherAbstractViews": 2569
+    "publisherUpdated": "2026-12-21",
+    "publisherVerification": "Cambridge Core Metrics tab: 2588 HTML views + 1802 PDF views; abstract views excluded",
+    "publisherHtmlViews": 2588,
+    "publisherPdfViews": 1802,
+    "publisherAbstractViews": 2574
   },
   "cambridge-crosswise": {
     "views": 1758,
     "downloads": 1196,
     "updated": "2026-12-13",
     "source": "https://www.cambridge.org/core/journals/political-analysis/article/biascorrected-estimator-for-the-crosswise-model-with-inattentive-respondents/A3A92B0C95713711980C9296DEAF7A1E",
-    "publisherAccesses": 2968,
+    "publisherAccesses": 2990,
     "publisherSource": "https://www.cambridge.org/core/journals/political-analysis/article/biascorrected-estimator-for-the-crosswise-model-with-inattentive-respondents/A3A92B0C95713711980C9296DEAF7A1E",
-    "publisherUpdated": "2026-12-18",
-    "publisherVerification": "Cambridge Core Metrics tab: 1767 HTML views + 1201 PDF views; abstract views excluded",
-    "publisherHtmlViews": 1767,
-    "publisherPdfViews": 1201,
-    "publisherAbstractViews": 2753
+    "publisherUpdated": "2026-12-21",
+    "publisherVerification": "Cambridge Core Metrics tab: 1775 HTML views + 1215 PDF views; abstract views excluded",
+    "publisherHtmlViews": 1775,
+    "publisherPdfViews": 1215,
+    "publisherAbstractViews": 2761
   },
   "cambridge-logical": {
     "views": 2910,
     "downloads": 1944,
     "updated": "2026-12-13",
     "source": "https://www.cambridge.org/core/journals/american-political-science-review/article/logical-model-for-predicting-minority-representation-application-to-redistricting-and-voting-rights-cases/86C3B6E592B2B9111F58634AE656CD60",
-    "publisherAccesses": 4891,
+    "publisherAccesses": 4897,
     "publisherSource": "https://www.cambridge.org/core/journals/american-political-science-review/article/logical-model-for-predicting-minority-representation-application-to-redistricting-and-voting-rights-cases/86C3B6E592B2B9111F58634AE656CD60",
     "publisherUpdated": "2026-12-21",
-    "publisherVerification": "Cambridge Core Metrics tab: 2930 HTML views + 1961 PDF views; abstract views excluded",
-    "publisherHtmlViews": 2930,
-    "publisherPdfViews": 1961,
-    "publisherAbstractViews": 5443
+    "publisherVerification": "Cambridge Core Metrics tab: 2933 HTML views + 1964 PDF views; abstract views excluded",
+    "publisherHtmlViews": 2933,
+    "publisherPdfViews": 1964,
+    "publisherAbstractViews": 5445
   }
 }
