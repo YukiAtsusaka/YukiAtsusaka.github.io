@@ -367,10 +367,7 @@ export default function Research() {
             >
               “Ranking Data in Political Science.”
             </a>{" "}
-            <strong>
-              <em>Early View</em>
-            </strong>{" "}
-            at <em>Nature: Scientific Data</em>.
+            <em>Nature: Scientific Data</em>.
             <br />
             <a
               href="https://political-rankings.github.io/"
