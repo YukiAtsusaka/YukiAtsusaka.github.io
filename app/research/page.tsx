@@ -361,7 +361,7 @@ export default function Research() {
             <span className="paper-number">6. </span>
             Atsusaka, Yuki, and Shubhangi Singh. 2026. {" "}
             <a
-              href="https://osf.io/preprints/socarxiv/5t2f9_v2"
+              href="https://www.nature.com/articles/s41597-026-08892-8"
               target="_blank"
               rel="noreferrer"
             >
@@ -378,6 +378,13 @@ export default function Research() {
               rel="noreferrer"
             >
               [Project website]
+            </a>{" "}
+            <a
+              href="https://osf.io/preprints/socarxiv/5t2f9_v2"
+              target="_blank"
+              rel="noreferrer"
+            >
+              [Preprint]
             </a>
             <Abstract paperId="5t2f9_v2">
               Across scientific disciplines, researchers have used ranking data
